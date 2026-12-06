@@ -73,12 +73,13 @@
 
           shadow = {
             enabled = true;
-            range = 20;
             offset = [
               0
-              2
+              4
             ];
+            range = 12;
             render_power = 3;
+            scale = 0.9;
           };
         };
 
