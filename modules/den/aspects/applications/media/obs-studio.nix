@@ -52,7 +52,12 @@ in
             obs-vkcapture
             input-overlay
           ];
+
         };
       };
+    persistHome.directories = [
+      ".config/obs-studio"
+    ];
   };
+
 }
