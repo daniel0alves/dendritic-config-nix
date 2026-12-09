@@ -17,7 +17,7 @@ in
           "prefer-6ghz"
           "balanced"
         ];
-        default = "prefer-5ghz";
+        default = "balanced";
         description = "Frequency band ranking preset mapped to networking.wireless.iwd.settings.Rank.BandModifier* multipliers.";
       };
     };
