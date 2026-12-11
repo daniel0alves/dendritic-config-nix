@@ -86,7 +86,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     stylix = {
-      url = "github:nix-community/stylix/3482216365d1a373c31b5d500a8671ff78f66a10";
+      url = "github:nix-community/stylix/release-26.11";
       inputs = {
         flake-parts.follows = "flake-parts";
         nixpkgs.follows = "nixpkgs";
